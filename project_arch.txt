@@ -1,0 +1,16 @@
+wedding_guest_app/
+├── app.py
+├── config.py
+├── db.py
+├── utils.py
+├── requirements.txt
+├── README.md
+├── assets/              # ← put your wedding logo image here (e.g., assets/wedding_logo.png)
+├── data/                # auto‑created (SQLite DB)
+├── uploads/             # auto‑created (guest photos)
+└── pages/
+    ├── 1_Events.py
+    ├── 2_Locations.py
+    ├── 3_Help_Desk.py
+    ├── 4_Photo_Uploads.py
+    └── 5_Gallery.py

@@ -1,0 +1,6 @@
+streamlit>=1.31
+pytz
+python-dateutil
+folium
+streamlit-folium
+Pillow
