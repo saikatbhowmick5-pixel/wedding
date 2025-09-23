@@ -5,6 +5,7 @@ import streamlit as st
 from config import SITE_TITLE, TAGLINE, FONT_BODY, FONT_HEADING, bride, groom
 import db
 from utils import show_logo, fancy_title, couple_intro
+import pandas as pd
 
 import uuid
 from urllib.parse import quote_plus
