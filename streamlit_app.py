@@ -66,7 +66,7 @@ with st.container():
 with st.sidebar:
     st.header("Navigate")
     if st.button("🏠 Home"):
-        st.switch_page("app.py")
+        st.switch_page("streamlit_app.py")
     if st.button("📅 Events & Schedule"):
         st.switch_page("pages/1_Events.py")
     if st.button("🗺️ Locations & Directions"):
